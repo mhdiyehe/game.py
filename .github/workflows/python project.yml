@@ -1,5 +1,4 @@
 name: Python Project
-
 on:
   push:
     branches: ["main"]
@@ -7,7 +6,6 @@ on:
 jobs:
   run:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -19,3 +17,7 @@ jobs:
 
       - name: Run Game Tests
         run: python -m unittest test_game.py -v
+
+      - name: Run Python Game
+        run: |
+          seq 1 20 | python game.py
