@@ -17,6 +17,5 @@ jobs:
         with:
           python-version: "3.11"
 
-
-      - name: Run Python
-        run: seq 1 20 | python game.py
+      - name: Run Game Tests
+        run: python -m unittest test_game.py -v
