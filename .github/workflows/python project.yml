@@ -19,4 +19,4 @@ jobs:
 
 
       - name: Run Python
-        run: python -m py_compile game.py
+        run: seq 1 20 | python game.py
