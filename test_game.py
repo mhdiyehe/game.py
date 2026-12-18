@@ -18,5 +18,5 @@ class TestNumberGame(unittest.TestCase):
         guess = 10
         self.assertEqual(guess, number)
 
-if name == "main":
+if __name__ == "__main__":
     unittest.main()
